@@ -1,0 +1,12 @@
+Space
+400 0
+1 8.4906 1 0 0
+0
+3
+0
+8
+0
+8
+0
+8
+img/menu/load/space_load.png
